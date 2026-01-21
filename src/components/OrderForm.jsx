@@ -88,7 +88,7 @@ export default function OrderForm({ onCancel }) {
                                     <input type="text" style={{ width: '100%', border: 'none' }} value={line.item} onChange={(e) => handleLineChange(line.id, 'item', e.target.value)} />
                                 </td>
                                 <td style={{ border: '1px solid #ccc' }}>
-                                    <span>Item Description {idx + 1}</span>
+                                    <input type="text" style={{ width: '100%', border: 'none' }} value={line.description || ''} onChange={(e) => handleLineChange(line.id, 'description', e.target.value)} />
                                 </td>
                                 <td style={{ border: '1px solid #ccc' }}>
                                     <input type="number" style={{ width: '100%', border: 'none', textAlign: 'right' }} value={line.qty} onChange={(e) => handleLineChange(line.id, 'qty', e.target.value)} />
